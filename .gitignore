@@ -1,0 +1,17 @@
+# dados do jogo e tudo o que deriva deles: nunca publicar
+data_local/
+build/
+dsi/build/
+*.bin
+*.nds
+*.chd
+*.zip
+*.iso
+*.dec
+*.sav
+*.u2
+*.29f400*
+*.wav
+*.ppm
+__pycache__/
+*.exe
